@@ -185,7 +185,7 @@
     "start-web": "node start-web-auth.js"
   },
   "dependencies": {
-    "axios": "^1.6.2",
+    "axios": "^1.13.5",
     "ws": "^8.14.2"
   },
   "devDependencies": {
